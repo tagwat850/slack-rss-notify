@@ -1,0 +1,23 @@
+# 表示用ラベル(任意)
+name: Tech News
+
+# このチャンネル用 webhook URL を保持する環境変数名
+# GitHub Secrets にこの名前で webhook を登録する
+webhook_env: SLACK_WEBHOOK_TECH
+
+# true: Block Kit でサムネイル付きカード表示 (画像はフィードから抽出)
+# false (デフォルト): プレーンテキスト + リンク
+rich: true
+
+# タイトルにいずれかが (大小無視で) 含まれる場合、投稿の先頭に
+# `[RSS NOTIFY] {一致した検索文字列}` を付与する
+keywords:
+  - Rust
+  - Python
+  - LLM
+
+feeds:
+  - name: Hacker News Front Page
+    url: https://hnrss.org/frontpage
+  - name: Publickey
+    url: https://www.publickey1.jp/atom.xml
